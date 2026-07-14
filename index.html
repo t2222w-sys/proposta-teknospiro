@@ -1,0 +1,743 @@
+<!DOCTYPE html>
+<html lang="pt" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Teknospiro | Soluções Industriais AVAC e Fabrico de Condutas de Ar</title>
+  
+  <!-- Meta Tags SEO -->
+  <meta name="description" content="Fundada em 2008, a Teknospiro é especialista no fabrico de condutas de ar redondas (Spiro), retangulares, pré-isoladas (Pir-Alu) e corte a laser. Apoio completo a instaladores de AVAC nacionais e internacionais com materiais de alta qualidade e rapidez de entrega.">
+  <meta name="keywords" content="Teknospiro, AVAC, condutas de ar, tubo spiro, pir-alu, conduta retangular, corte laser, proteção mecânica, difusão, climatização, Leiria, Algarve, ventilação">
+  <meta name="author" content="Teknospiro, Lda">
+  <meta property="og:title" content="Teknospiro | Soluções Industriais AVAC e Fabrico de Condutas de Ar">
+  <meta property="og:description" content="Líder nacional no fabrico de condutas de ventilação Spiro, retangulares e painel pré-isolado. Conheça as nossas soluções premium com entrega rápida em Portugal e estrangeiro.">
+  <meta property="og:image" content="https://static.wixstatic.com/media/54ee6b_25fa198d871148a7929547428d252aad.png/v1/fill/w_196,h_216,al_c,lg_1,q_85,enc_avif,quality_auto/WETWEGWETW.png">
+  <meta property="og:type" content="website">
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="https://static.wixstatic.com/media/54ee6b_25fa198d871148a7929547428d252aad.png/v1/fill/w_32,h_32,al_c/WETWEGWETW.png">
+
+  <!-- Google Fonts: Outfit & Inter -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <!-- Tailwind CSS CDN -->
+  <script src="https://cdn.tailwindcss.com"></script>
+  
+  <!-- FontAwesome for Icons -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+
+  <!-- Custom Tailwind Config -->
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            brand: {
+              navy: '#1F242E',      // Fundo escuro corporativo
+              blue: '#166AEA',      // Azul técnico dinâmico
+              gray: '#6B7280',      // Cinza aço
+              light: '#F9FAFB',     // Cinza muito claro de fundo
+              dark: '#111827',      // Preto profundo
+            }
+          },
+          fontFamily: {
+            sans: ['Inter', 'sans-serif'],
+            display: ['Outfit', 'sans-serif'],
+          }
+        }
+      }
+    }
+  </script>
+
+  <!-- Custom CSS for Blueprint Grid and Styling -->
+  <link rel="stylesheet" href="style.css">
+</head>
+<body class="bg-brand-navy text-white font-sans antialiased selection:bg-brand-blue selection:text-white overflow-x-hidden">
+
+  <!-- Cabeçalho (Fixed Navigation) -->
+  <header id="navbar" class="fixed top-0 left-0 w-full z-40 transition-all duration-300 border-b border-white/5 bg-brand-navy/90 backdrop-blur-md">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex items-center justify-between h-20">
+        
+        <!-- Logo -->
+        <a href="#home" class="flex items-center space-x-3 group">
+          <img src="https://static.wixstatic.com/media/54ee6b_07bfb6d3b789485798ecec1bc8130609~mv2.png/v1/fill/w_116,h_38,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/logo%20tek%20Branco.png" 
+               alt="Teknospiro Logo" class="h-10 w-auto object-contain transition-transform duration-300 group-hover:scale-105">
+        </a>
+
+        <!-- Links de Navegação (Desktop) -->
+        <nav class="hidden md:flex space-x-8">
+          <a href="#home" class="nav-link text-white/80 hover:text-white font-medium text-sm tracking-wide transition-colors">Home</a>
+          <a href="#empresa" class="nav-link text-white/80 hover:text-white font-medium text-sm tracking-wide transition-colors">Empresa</a>
+          <a href="#servicos" class="nav-link text-white/80 hover:text-white font-medium text-sm tracking-wide transition-colors">Serviços</a>
+          <a href="#galeria" class="nav-link text-white/80 hover:text-white font-medium text-sm tracking-wide transition-colors">Galeria</a>
+          <a href="#contactos" class="nav-link text-white/80 hover:text-white font-medium text-sm tracking-wide transition-colors">Contactos</a>
+        </nav>
+
+        <!-- Ação Rápida (Telefone Sede) -->
+        <div class="hidden lg:flex items-center">
+          <a href="tel:+351244821796" class="inline-flex items-center space-x-2 bg-white/10 hover:bg-brand-blue text-white hover:text-white text-xs font-semibold px-4 py-2.5 rounded-full border border-white/10 hover:border-brand-blue transition-all duration-300 shadow-md">
+            <i class="fa-solid fa-phone"></i>
+            <span>Sede Leiria: +351 244 821 796</span>
+          </a>
+        </div>
+
+        <!-- Botão Menu Mobile -->
+        <button id="mobile-menu-btn" class="md:hidden text-white hover:text-brand-blue focus:outline-none p-2" aria-label="Abrir Menu">
+          <i class="fa-solid fa-bars text-2xl" id="menu-icon"></i>
+        </button>
+
+      </div>
+    </div>
+
+    <!-- Menu Dropdown (Mobile) -->
+    <div id="mobile-menu" class="hidden md:hidden bg-brand-navy/95 border-b border-white/5 backdrop-blur-lg">
+      <div class="px-2 pt-2 pb-6 space-y-1 sm:px-3 text-center">
+        <a href="#home" class="mobile-nav-link block px-3 py-3 rounded-lg text-white/80 hover:text-white hover:bg-white/5 font-medium text-base">Home</a>
+        <a href="#empresa" class="mobile-nav-link block px-3 py-3 rounded-lg text-white/80 hover:text-white hover:bg-white/5 font-medium text-base">Empresa</a>
+        <a href="#servicos" class="mobile-nav-link block px-3 py-3 rounded-lg text-white/80 hover:text-white hover:bg-white/5 font-medium text-base">Serviços</a>
+        <a href="#galeria" class="mobile-nav-link block px-3 py-3 rounded-lg text-white/80 hover:text-white hover:bg-white/5 font-medium text-base">Galeria</a>
+        <a href="#contactos" class="mobile-nav-link block px-3 py-3 rounded-lg text-white/80 hover:text-white hover:bg-white/5 font-medium text-base">Contactos</a>
+        <div class="pt-4 px-4">
+          <a href="tel:+351244821796" class="flex items-center justify-center space-x-2 bg-brand-blue hover:bg-brand-blue/90 text-white font-semibold py-3 rounded-full shadow-lg">
+            <i class="fa-solid fa-phone"></i>
+            <span>Ligar para a Sede</span>
+          </a>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- Hero Section -->
+  <section id="home" class="relative min-h-screen flex items-center pt-24 pb-16 overflow-hidden bg-brand-navy blueprint-grid">
+    <!-- Efeito de Luz Metálica sutil -->
+    <div class="absolute inset-0 bg-gradient-to-tr from-brand-navy via-brand-navy to-brand-blue/10 pointer-events-none"></div>
+    <div class="absolute top-1/4 right-0 w-96 h-96 bg-brand-blue/10 rounded-full blur-3xl pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full relative z-10">
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Copywriting Hero -->
+        <div class="lg:col-span-7 text-center lg:text-left space-y-8" data-animate>
+          <div class="inline-flex items-center space-x-2 px-3.5 py-1.5 rounded-full bg-white/5 border border-white/10 text-xs font-semibold text-brand-blue tracking-wide uppercase">
+            <span class="flex h-2 w-2 relative">
+              <span class="animate-ping absolute inline-flex h-full w-full rounded-full bg-brand-blue opacity-75"></span>
+              <span class="relative inline-flex rounded-full h-2 w-2 bg-brand-blue"></span>
+            </span>
+            <span>Desde 2008 a Liderar no Setor AVAC</span>
+          </div>
+
+          <h1 class="font-display font-extrabold text-4xl sm:text-5xl lg:text-6xl tracking-tight text-white leading-none">
+            Soluções Técnicas Premium de <span class="text-transparent bg-clip-text bg-gradient-to-r from-brand-blue to-cyan-400">Condutas de Ar</span>
+          </h1>
+
+          <p class="text-base sm:text-lg text-white/80 max-w-2xl mx-auto lg:mx-0 leading-relaxed font-light">
+            "Os clientes são a nossa principal preocupação, trabalhamos diariamente para a sua total satisfação." Analisamos criteriosamente as necessidades do seu projeto para fornecer material de alta qualidade e durabilidade com máxima rapidez de entrega.
+          </p>
+
+          <div class="flex flex-col sm:flex-row items-center justify-center lg:justify-start gap-4">
+            <!-- Botões sem scroll cortado (min-height 100vh com padding) -->
+            <a href="tel:+351244821796" class="w-full sm:w-auto inline-flex items-center justify-center space-x-2 bg-brand-blue hover:bg-brand-blue/90 text-white font-semibold px-8 py-4 rounded-full shadow-lg transition-all duration-300 hover:scale-105 active:scale-95 text-base border border-transparent">
+              <i class="fa-solid fa-phone-volume text-lg"></i>
+              <span>Ligar Agora</span>
+            </a>
+            <a href="#servicos" class="w-full sm:w-auto inline-flex items-center justify-center space-x-2 bg-white/5 hover:bg-white/10 text-white font-semibold px-8 py-4 rounded-full border border-white/15 hover:border-white/25 transition-all duration-300 hover:scale-105 active:scale-95 text-base shadow-sm">
+              <span>Nossos Serviços</span>
+              <i class="fa-solid fa-chevron-down text-sm"></i>
+            </a>
+          </div>
+
+          <!-- Estatísticas/Destaques Rápidos -->
+          <div class="grid grid-cols-3 gap-6 pt-6 border-t border-white/5 max-w-md mx-auto lg:mx-0">
+            <div>
+              <div class="font-display font-bold text-2xl text-brand-blue">100%</div>
+              <div class="text-xs text-white/60 font-medium mt-1">Clientes Satisfeitos</div>
+            </div>
+            <div>
+              <div class="font-display font-bold text-2xl text-white">2008</div>
+              <div class="text-xs text-white/60 font-medium mt-1">Ano de Fundação</div>
+            </div>
+            <div>
+              <div class="font-display font-bold text-2xl text-white">AVAC</div>
+              <div class="text-xs text-white/60 font-medium mt-1">Especialistas Líderes</div>
+            </div>
+          </div>
+
+        </div>
+
+        <!-- Visual Hero (Imagem Original do Wix) -->
+        <div class="lg:col-span-5 relative" data-animate>
+          <div class="relative mx-auto max-w-md lg:max-w-none rounded-2xl overflow-hidden shadow-2xl border border-white/10 group">
+            <div class="absolute inset-0 bg-brand-navy/20 mix-blend-multiply z-10 pointer-events-none"></div>
+            <!-- Imagem Alusiva de Alta Qualidade -->
+            <img src="hero_ventilation.png" 
+                 alt="Sistemas de Ventilação e Condutas de Ar AVAC" class="w-full h-80 lg:h-96 object-cover object-center transition-transform duration-700 group-hover:scale-105">
+            <div class="absolute bottom-0 left-0 w-full p-6 bg-gradient-to-t from-brand-navy via-brand-navy/60 to-transparent z-20">
+              <div class="flex items-center space-x-3">
+                <img src="https://static.wixstatic.com/media/54ee6b_25fa198d871148a7929547428d252aad.png/v1/fill/w_196,h_216,al_c,lg_1,q_85,enc_avif,quality_auto/WETWEGWETW.png" 
+                     alt="Símbolo Teknospiro" class="h-10 w-auto object-contain">
+                <div>
+                  <h4 class="font-display font-bold text-sm text-white">Teknospiro, Lda</h4>
+                  <p class="text-xs text-white/75">Qualidade comprovada e engenharia de precisão</p>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Empresa Section -->
+  <section id="empresa" class="relative py-24 bg-brand-dark overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_left,rgba(22,106,234,0.03),transparent)] pointer-events-none"></div>
+    
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <!-- Cabeçalho de Secção -->
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4" data-animate>
+        <span class="text-xs font-semibold text-brand-blue tracking-widest uppercase">Quem Somos</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white tracking-tight">
+          Competência, Rigor e Excelência no Setor de AVAC
+        </h2>
+        <div class="h-1 w-20 bg-brand-blue mx-auto rounded-full"></div>
+      </div>
+
+      <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+        
+        <!-- Textos Empresa (Copywriting Persuasivo Otimizado) -->
+        <div class="lg:col-span-7 space-y-6 text-white/80 leading-relaxed font-light" data-animate>
+          <p>
+            Fundada em 2008, a <strong class="text-white font-medium">TeKnospiro</strong> nasceu com a missão clara de fornecer apoio e material de excelência às empresas instaladoras de AVAC (Aquecimento, Ventilação e Ar Condicionado), cobrindo tanto as exigências do mercado nacional como internacional.
+          </p>
+          <p>
+            A nossa missão é proporcionar materiais de alta qualidade com valores extremamente competitivos e com tempos de resposta ágeis, adaptados às exigências de cada obra ou projeto. Analisamos com minúcia técnica cada solução de forma a oferecer a melhor resposta a nível funcional e orçamental.
+          </p>
+          <p>
+            Acreditamos que uma equipa altamente qualificada e com experiência consolidada é a base do sucesso. Todos os nossos técnicos e colaboradores passam por um processo de seleção rigoroso, garantindo profissionalismo, precisão e uma postura de máxima responsabilidade corporativa.
+          </p>
+          <p class="border-l-2 border-brand-blue pl-4 py-1.5 bg-brand-blue/5 text-white/90 rounded-r-lg font-normal italic">
+            "Somos peritos no fabrico de condutas de ar redondas (Spiro) ou retangulares, no desenvolvimento de novos produtos e na representação das marcas líderes de mercado. A nossa competência é o alicerce para o sucesso do seu negócio."
+          </p>
+          <p>
+            Convidamo-lo a visitar as nossas instalações industriais e a obter o aconselhamento especializado dos nossos técnicos, que acompanham as tendências tecnológicas de AVAC para garantir que recebe sempre a solução mais inovadora do mercado.
+          </p>
+        </div>
+
+        <!-- Imagens Originais da Empresa -->
+        <div class="lg:col-span-5 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-1 gap-6" data-animate>
+          
+          <div class="relative rounded-xl overflow-hidden shadow-lg border border-white/5 group">
+            <img src="https://static.wixstatic.com/media/54ee6b_d9e8ffd5058049d2b5758c4ad3b2db30.jpg/v1/fill/w_363,h_436,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/54ee6b_d9e8ffd5058049d2b5758c4ad3b2db30.jpg" 
+                 alt="Instalações de Fabrico de Condutas Teknospiro" class="w-full h-64 object-cover object-center transition-transform duration-500 group-hover:scale-105">
+            <div class="absolute inset-0 bg-brand-dark/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+              <span class="text-xs font-semibold text-white tracking-wide uppercase">Capacidade Produtiva de Elevada Escala</span>
+            </div>
+          </div>
+
+          <div class="relative rounded-xl overflow-hidden shadow-lg border border-white/5 group">
+            <img src="https://static.wixstatic.com/media/54ee6b_7d717f034bea4f4384b8bd8f7accad6b.jpg/v1/fill/w_363,h_436,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/54ee6b_7d717f034bea4f4384b8bd8f7accad6b.jpg" 
+                 alt="Qualidade do Fabrico Industrial" class="w-full h-64 object-cover object-center transition-transform duration-500 group-hover:scale-105">
+            <div class="absolute inset-0 bg-brand-dark/40 opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex items-end p-4">
+              <span class="text-xs font-semibold text-white tracking-wide uppercase">Técnicos Especialistas Qualificados</span>
+            </div>
+          </div>
+
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Serviços Section -->
+  <section id="servicos" class="relative py-24 bg-brand-navy overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_right,rgba(22,106,234,0.03),transparent)] pointer-events-none"></div>
+    
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <!-- Cabeçalho de Secção -->
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4" data-animate>
+        <span class="text-xs font-semibold text-brand-blue tracking-widest uppercase">Nossos Serviços</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white tracking-tight">
+          Soluções Completas e Fabrico à Medida para AVAC
+        </h2>
+        <div class="h-1 w-20 bg-brand-blue mx-auto rounded-full"></div>
+      </div>
+
+      <!-- Grelha de Serviços (Bordas arredondadas e micro-interações sintonizadas) -->
+      <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8" data-animate>
+        
+        <!-- Serviço 1: Tubo Spiro -->
+        <div class="bg-brand-dark/50 border border-white/5 rounded-2xl overflow-hidden shadow-lg hover:border-brand-blue/30 transition-all duration-300 flex flex-col group">
+          <div class="relative h-52 overflow-hidden">
+            <img src="https://static.wixstatic.com/media/54ee6b_d57a315910504abf8ae6397074249838~mv2.jpg/v1/fill/w_273,h_205,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/djhd_edited.jpg" 
+                 alt="Fabrico de Tubo Spiro" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            <div class="absolute top-4 left-4 bg-brand-blue text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-md">
+              Ventilação Circular
+            </div>
+          </div>
+          <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+            <div class="space-y-2">
+              <h3 class="font-display font-bold text-xl text-white">Tubo Spiro</h3>
+              <p class="text-sm text-white/70 leading-relaxed font-light">
+                Condutas de ar circulares cravadas em espiral, de alta rigidez estrutural e reduzida perda de carga. Soluções perfeitamente estanques e duráveis.
+              </p>
+            </div>
+            <!-- Botões direcionados ao WhatsApp do Algarve conforme as regras -->
+            <a href="https://wa.me/351926995388?text=Ol%C3%A1%20Teknospiro!%20Gostaria%20de%20solicitar%20informa%C3%A7%C3%B5es/or%C3%A7amento%20sobre%20Tubo%20Spiro." 
+               target="_blank" class="w-full inline-flex items-center justify-center space-x-2 bg-white/5 hover:bg-brand-blue hover:text-white text-white/90 text-sm font-semibold py-2.5 rounded-full border border-white/10 hover:border-transparent transition-all duration-300 shadow-sm">
+              <span>Orçamento via WhatsApp</span>
+              <i class="fa-solid fa-arrow-right text-xs"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Serviço 2: Fabrico Pir-Alu -->
+        <div class="bg-brand-dark/50 border border-white/5 rounded-2xl overflow-hidden shadow-lg hover:border-brand-blue/30 transition-all duration-300 flex flex-col group">
+          <div class="relative h-52 overflow-hidden">
+            <img src="https://static.wixstatic.com/media/54ee6b_be915b6241494271aff3bb11a39945e1.jpg/v1/fill/w_271,h_206,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/54ee6b_be915b6241494271aff3bb11a39945e1.jpg" 
+                 alt="Fabrico Pir-Alu" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            <div class="absolute top-4 left-4 bg-brand-blue text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-md">
+              Painel Pré-Isolado
+            </div>
+          </div>
+          <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+            <div class="space-y-2">
+              <h3 class="font-display font-bold text-xl text-white">Fabrico Pir-Alu</h3>
+              <p class="text-sm text-white/70 leading-relaxed font-light">
+                Condutas de ar fabricadas em painel pré-isolado de poliuretano (Piralu / P3) para uma excelente atenuação térmica e acústica, com peso ultraleve.
+              </p>
+            </div>
+            <a href="https://wa.me/351926995388?text=Ol%C3%A1%20Teknospiro!%20Gostaria%20de%20solicitar%20informa%C3%A7%C3%B5es/or%C3%A7amento%20sobre%20Fabrico%20Pir-Alu." 
+               target="_blank" class="w-full inline-flex items-center justify-center space-x-2 bg-white/5 hover:bg-brand-blue hover:text-white text-white/90 text-sm font-semibold py-2.5 rounded-full border border-white/10 hover:border-transparent transition-all duration-300 shadow-sm">
+              <span>Orçamento via WhatsApp</span>
+              <i class="fa-solid fa-arrow-right text-xs"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Serviço 3: Conduta Rectangular -->
+        <div class="bg-brand-dark/50 border border-white/5 rounded-2xl overflow-hidden shadow-lg hover:border-brand-blue/30 transition-all duration-300 flex flex-col group">
+          <div class="relative h-52 overflow-hidden">
+            <img src="https://static.wixstatic.com/media/54ee6b_4d803a436cb342bbbb6f98199b9c9169.jpg/v1/fill/w_273,h_206,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/54ee6b_4d803a436cb342bbbb6f98199b9c9169.jpg" 
+                 alt="Conduta Rectangular" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            <div class="absolute top-4 left-4 bg-brand-blue text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-md">
+              Geometria à Medida
+            </div>
+          </div>
+          <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+            <div class="space-y-2">
+              <h3 class="font-display font-bold text-xl text-white">Conduta Rectangular</h3>
+              <p class="text-sm text-white/70 leading-relaxed font-light">
+                Desenho e produção de condutas de ar retangulares sob medida em chapa de aço galvanizado, perfeitamente ajustáveis à arquitetura do seu edifício.
+              </p>
+            </div>
+            <a href="https://wa.me/351926995388?text=Ol%C3%A1%20Teknospiro!%20Gostaria%20de%20solicitar%20informa%C3%A7%C3%B5es/or%C3%A7amento%20sobre%20Condutas%20Retangulares." 
+               target="_blank" class="w-full inline-flex items-center justify-center space-x-2 bg-white/5 hover:bg-brand-blue hover:text-white text-white/90 text-sm font-semibold py-2.5 rounded-full border border-white/10 hover:border-transparent transition-all duration-300 shadow-sm">
+              <span>Orçamento via WhatsApp</span>
+              <i class="fa-solid fa-arrow-right text-xs"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Serviço 4: Corte Laser -->
+        <div class="bg-brand-dark/50 border border-white/5 rounded-2xl overflow-hidden shadow-lg hover:border-brand-blue/30 transition-all duration-300 flex flex-col group">
+          <div class="relative h-52 overflow-hidden">
+            <img src="https://static.wixstatic.com/media/54ee6b_ed38a2cc84e7425aa86acf95d6d796a0.jpg/v1/fill/w_271,h_206,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/54ee6b_ed38a2cc84e7425aa86acf95d6d796a0.jpg" 
+                 alt="Corte Laser de Chapas" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            <div class="absolute top-4 left-4 bg-brand-blue text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-md">
+              Alta Precisão
+            </div>
+          </div>
+          <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+            <div class="space-y-2">
+              <h3 class="font-display font-bold text-xl text-white">Corte Laser</h3>
+              <p class="text-sm text-white/70 leading-relaxed font-light">
+                Corte industrial de chapas de alta definição e rapidez. Permite formatos complexos, acabamentos limpos de excelência e máxima economia de matéria-prima.
+              </p>
+            </div>
+            <a href="https://wa.me/351926995388?text=Ol%C3%A1%20Teknospiro!%20Gostaria%20de%20solicitar%20informa%C3%A7%C3%B5es/or%C3%A7amento%20sobre%20Corte%20Laser." 
+               target="_blank" class="w-full inline-flex items-center justify-center space-x-2 bg-white/5 hover:bg-brand-blue hover:text-white text-white/90 text-sm font-semibold py-2.5 rounded-full border border-white/10 hover:border-transparent transition-all duration-300 shadow-sm">
+              <span>Orçamento via WhatsApp</span>
+              <i class="fa-solid fa-arrow-right text-xs"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Serviço 5: Proteção Mecânica -->
+        <div class="bg-brand-dark/50 border border-white/5 rounded-2xl overflow-hidden shadow-lg hover:border-brand-blue/30 transition-all duration-300 flex flex-col group">
+          <div class="relative h-52 overflow-hidden">
+            <img src="https://static.wixstatic.com/media/54ee6b_6da43d4837e646f599de999e4a838f5a.jpg/v1/fill/w_273,h_206,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/54ee6b_6da43d4837e646f599de999e4a838f5a.jpg" 
+                 alt="Proteção Mecânica" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            <div class="absolute top-4 left-4 bg-brand-blue text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-md">
+              Resistência Industrial
+            </div>
+          </div>
+          <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+            <div class="space-y-2">
+              <h3 class="font-display font-bold text-xl text-white">Proteção Mecânica</h3>
+              <p class="text-sm text-white/70 leading-relaxed font-light">
+                Revestimentos de proteção externa contra intempéries, impactos mecânicos e agentes corrosivos para garantir a durabilidade e integridade das tubagens.
+              </p>
+            </div>
+            <a href="https://wa.me/351926995388?text=Ol%C3%A1%20Teknospiro!%20Gostaria%20de%20solicitar%20informa%C3%A7%C3%B5es/or%C3%A7amento%20sobre%20Prote%C3%A7%C3%A3o%20Mec%C3%A2nica." 
+               target="_blank" class="w-full inline-flex items-center justify-center space-x-2 bg-white/5 hover:bg-brand-blue hover:text-white text-white/90 text-sm font-semibold py-2.5 rounded-full border border-white/10 hover:border-transparent transition-all duration-300 shadow-sm">
+              <span>Orçamento via WhatsApp</span>
+              <i class="fa-solid fa-arrow-right text-xs"></i>
+            </a>
+          </div>
+        </div>
+
+        <!-- Serviço 6: Difusão -->
+        <div class="bg-brand-dark/50 border border-white/5 rounded-2xl overflow-hidden shadow-lg hover:border-brand-blue/30 transition-all duration-300 flex flex-col group">
+          <div class="relative h-52 overflow-hidden">
+            <img src="https://static.wixstatic.com/media/54ee6b_8183efa920804888a871cbed413e1a58.png/v1/fill/w_261,h_198,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/54ee6b_8183efa920804888a871cbed413e1a58.png" 
+                 alt="Componentes de Difusão de Ar" class="w-full h-full object-cover transition-transform duration-500 group-hover:scale-105">
+            <div class="absolute top-4 left-4 bg-brand-blue text-white text-xs font-bold px-3 py-1.5 rounded-full shadow-md">
+              Difusores & Grelhas
+            </div>
+          </div>
+          <div class="p-6 flex-grow flex flex-col justify-between space-y-4">
+            <div class="space-y-2">
+              <h3 class="font-display font-bold text-xl text-white">Difusão</h3>
+              <p class="text-sm text-white/70 leading-relaxed font-light">
+                Gama completa de difusores, grelhas, caixas de plenum e acessórios para a perfeita distribuição do ar nos espaços climatizados, mantendo o máximo conforto.
+              </p>
+            </div>
+            <a href="https://wa.me/351926995388?text=Ol%C3%A1%20Teknospiro!%20Gostaria%20de%20solicitar%20informa%C3%A7%C3%B5es/or%C3%A7amento%20sobre%20Difus%C3%A3o." 
+               target="_blank" class="w-full inline-flex items-center justify-center space-x-2 bg-white/5 hover:bg-brand-blue hover:text-white text-white/90 text-sm font-semibold py-2.5 rounded-full border border-white/10 hover:border-transparent transition-all duration-300 shadow-sm">
+              <span>Orçamento via WhatsApp</span>
+              <i class="fa-solid fa-arrow-right text-xs"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Galeria Section -->
+  <section id="galeria" class="relative py-24 bg-brand-dark overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_bottom_right,rgba(22,106,234,0.02),transparent)] pointer-events-none"></div>
+    
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <!-- Cabeçalho de Secção -->
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4" data-animate>
+        <span class="text-xs font-semibold text-brand-blue tracking-widest uppercase">Portfólio / Projetos</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white tracking-tight">
+          Galeria de Projetos e Produções Realizadas
+        </h2>
+        <p class="text-white/60 font-light text-sm max-w-md mx-auto">
+          "A maior demonstração da qualidade do nosso trabalho é o número elevado de clientes 100% satisfeitos."
+        </p>
+        <div class="h-1 w-20 bg-brand-blue mx-auto rounded-full"></div>
+      </div>
+
+      <!-- Grelha de Projetos Recriada Estritamente com Recursos Originais -->
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6" data-animate>
+        
+        <!-- Imagem 1 -->
+        <div class="gallery-card group relative overflow-hidden rounded-xl border border-white/5 shadow-md">
+          <img src="https://static.wixstatic.com/media/54ee6b_d5283be8e60245c19b8ba3815e17170e.jpg/v1/fill/w_270,h_201,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/54ee6b_d5283be8e60245c19b8ba3815e17170e.jpg" 
+               alt="Projeto AVAC - Conduta Instalada" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-brand-navy via-brand-navy/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5">
+            <span class="text-xs font-semibold text-brand-blue tracking-wide uppercase">Instalação AVAC</span>
+            <h4 class="font-display font-bold text-white text-base">Sistemas de Condutas Circulares</h4>
+          </div>
+        </div>
+
+        <!-- Imagem 2 -->
+        <div class="gallery-card group relative overflow-hidden rounded-xl border border-white/5 shadow-md">
+          <img src="https://static.wixstatic.com/media/54ee6b_faa10f6775f34d36a5598831ccefd56f.jpg/v1/fill/w_270,h_198,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/54ee6b_faa10f6775f34d36a5598831ccefd56f.jpg" 
+               alt="Fabrico de Condutas Metálicas" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-brand-navy via-brand-navy/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5">
+            <span class="text-xs font-semibold text-brand-blue tracking-wide uppercase">Fábrica</span>
+            <h4 class="font-display font-bold text-white text-base">Processo de Corte e Montagem</h4>
+          </div>
+        </div>
+
+        <!-- Imagem 3 -->
+        <div class="gallery-card group relative overflow-hidden rounded-xl border border-white/5 shadow-md">
+          <img src="https://static.wixstatic.com/media/54ee6b_a4b66fd4beac4b4db6262cf8f3142e0f.jpg/v1/fill/w_270,h_195,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/54ee6b_a4b66fd4beac4b4db6262cf8f3142e0f.jpg" 
+               alt="Condutas Retangulares Acabadas" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-brand-navy via-brand-navy/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5">
+            <span class="text-xs font-semibold text-brand-blue tracking-wide uppercase">Acabamento</span>
+            <h4 class="font-display font-bold text-white text-base">Condutas Retangulares Metálicas</h4>
+          </div>
+        </div>
+
+        <!-- Imagem 4 -->
+        <div class="gallery-card group relative overflow-hidden rounded-xl border border-white/5 shadow-md">
+          <img src="https://static.wixstatic.com/media/54ee6b_c223b3fe606e42acb3087a712100681c.jpg/v1/fill/w_261,h_201,al_c,lg_1,q_80,enc_avif,quality_auto/54ee6b_c223b3fe606e42acb3087a712100681c.jpg" 
+               alt="Isolamento e Tubagens" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-brand-navy via-brand-navy/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5">
+            <span class="text-xs font-semibold text-brand-blue tracking-wide uppercase">Isolamento Térmico</span>
+            <h4 class="font-display font-bold text-white text-base">Proteção Mecânica Aplicada</h4>
+          </div>
+        </div>
+
+        <!-- Imagem 5 -->
+        <div class="gallery-card group relative overflow-hidden rounded-xl border border-white/5 shadow-md">
+          <img src="https://static.wixstatic.com/media/54ee6b_d7d5fd1294604027b1528daa1fe11abe.jpg/v1/fill/w_273,h_201,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/54ee6b_d7d5fd1294604027b1528daa1fe11abe.jpg" 
+               alt="Condutas Instaladas no Teto" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-brand-navy via-brand-navy/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5">
+            <span class="text-xs font-semibold text-brand-blue tracking-wide uppercase">Instalação Comercial</span>
+            <h4 class="font-display font-bold text-white text-base">Distribuição de Ar Secundário</h4>
+          </div>
+        </div>
+
+        <!-- Imagem 6 -->
+        <div class="gallery-card group relative overflow-hidden rounded-xl border border-white/5 shadow-md">
+          <img src="https://static.wixstatic.com/media/54ee6b_177bf437f3f5452c898bed89f00e7057.jpg/v1/fill/w_261,h_198,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/54ee6b_177bf437f3f5452c898bed89f00e7057.jpg" 
+               alt="Tubo Flexível e Difusão" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-brand-navy via-brand-navy/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5">
+            <span class="text-xs font-semibold text-brand-blue tracking-wide uppercase">Difusão Térmica</span>
+            <h4 class="font-display font-bold text-white text-base">Grelhas e Ligações Flexíveis</h4>
+          </div>
+        </div>
+
+        <!-- Imagem 7 -->
+        <div class="gallery-card group relative overflow-hidden rounded-xl border border-white/5 shadow-md">
+          <img src="https://static.wixstatic.com/media/54ee6b_0fe943ec570e4952b206e654201da48f.jpg/v1/fill/w_261,h_195,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/54ee6b_0fe943ec570e4952b206e654201da48f.jpg" 
+               alt="Linha de Fabrico Spiro" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-brand-navy via-brand-navy/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5">
+            <span class="text-xs font-semibold text-brand-blue tracking-wide uppercase">Produção Automática</span>
+            <h4 class="font-display font-bold text-white text-base">Calibração de Tubo Helicoidal</h4>
+          </div>
+        </div>
+
+        <!-- Imagem 8 -->
+        <div class="gallery-card group relative overflow-hidden rounded-xl border border-white/5 shadow-md">
+          <img src="https://static.wixstatic.com/media/54ee6b_66834194317f47469fb08905a1ca2175.jpg/v1/fill/w_273,h_198,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/54ee6b_66834194317f47469fb08905a1ca2175.jpg" 
+               alt="Painel Pir-Alu Cortado" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-brand-navy via-brand-navy/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5">
+            <span class="text-xs font-semibold text-brand-blue tracking-wide uppercase">Pré-Isolado</span>
+            <h4 class="font-display font-bold text-white text-base">Corte de Alta Precisão Pir-Alu</h4>
+          </div>
+        </div>
+
+        <!-- Imagem 9 -->
+        <div class="gallery-card group relative overflow-hidden rounded-xl border border-white/5 shadow-md">
+          <img src="https://static.wixstatic.com/media/54ee6b_97763d098973429882c7f1e098055926.jpg/v1/fill/w_273,h_195,al_c,q_80,usm_0.66_1.00_0.01,enc_avif,quality_auto/54ee6b_97763d098973429882c7f1e098055926.jpg" 
+               alt="Acessórios e Curvas Spiro" class="w-full h-64 object-cover transition-transform duration-500 group-hover:scale-105">
+          <div class="absolute inset-0 bg-gradient-to-t from-brand-navy via-brand-navy/30 to-transparent opacity-0 group-hover:opacity-100 transition-opacity duration-300 flex flex-col justify-end p-5">
+            <span class="text-xs font-semibold text-brand-blue tracking-wide uppercase">Acessórios</span>
+            <h4 class="font-display font-bold text-white text-base">Curvas e Derivações Estanques</h4>
+          </div>
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Marcas Parceiras Section (Otimizado com as representações reais) -->
+  <section class="py-16 bg-brand-navy border-t border-b border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="text-center mb-10">
+        <h3 class="text-xs font-semibold text-brand-blue tracking-widest uppercase">Marcas de Referência no Fabrico</h3>
+      </div>
+      <div class="flex flex-wrap items-center justify-center gap-12 md:gap-20 opacity-75 grayscale hover:opacity-100 transition-opacity duration-300">
+        <!-- Piralu -->
+        <div class="flex flex-col items-center">
+          <span class="font-display font-extrabold text-2xl tracking-wider text-white">PIRALU</span>
+          <span class="text-[9px] text-brand-blue tracking-widest uppercase mt-1">Pré-Isolados</span>
+        </div>
+        <!-- P3 -->
+        <div class="flex flex-col items-center">
+          <span class="font-display font-extrabold text-3xl tracking-widest text-white">P3</span>
+          <span class="text-[9px] text-brand-blue tracking-widest uppercase mt-1">Duct System</span>
+        </div>
+        <!-- Climaver -->
+        <div class="flex flex-col items-center">
+          <span class="font-display font-extrabold text-2xl tracking-wider text-white">CLIMAVER</span>
+          <span class="text-[9px] text-brand-blue tracking-widest uppercase mt-1">Saint-Gobain</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contactos Section -->
+  <section id="contactos" class="relative py-24 bg-brand-navy overflow-hidden">
+    <div class="absolute inset-0 bg-[radial-gradient(circle_at_top_left,rgba(22,106,234,0.03),transparent)] pointer-events-none"></div>
+
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 relative z-10">
+      
+      <!-- Cabeçalho de Secção -->
+      <div class="text-center max-w-3xl mx-auto mb-16 space-y-4" data-animate>
+        <span class="text-xs font-semibold text-brand-blue tracking-widest uppercase">Onde Estamos</span>
+        <h2 class="font-display font-extrabold text-3xl sm:text-4xl text-white tracking-tight">
+          Fale Connosco ou Visite as Nossas Instalações
+        </h2>
+        <div class="h-1 w-20 bg-brand-blue mx-auto rounded-full"></div>
+      </div>
+
+      <!-- Estrutura Dual (Sede Leiria & Filial Algarve) -->
+      <div class="grid grid-cols-1 lg:grid-cols-2 gap-12" data-animate>
+        
+        <!-- Sede Leiria (Telefone Fixo em Destaque) -->
+        <div class="bg-brand-dark/40 border border-white/5 p-8 rounded-2xl space-y-6 flex flex-col justify-between">
+          <div class="space-y-6">
+            <div class="flex items-center space-x-4">
+              <div class="w-12 h-12 bg-brand-blue/10 border border-brand-blue/20 rounded-full flex items-center justify-center text-brand-blue text-xl">
+                <i class="fa-solid fa-industry"></i>
+              </div>
+              <div>
+                <span class="text-xs text-brand-blue font-semibold tracking-wider uppercase">Sede & Produção</span>
+                <h3 class="font-display font-bold text-2xl text-white">Leiria</h3>
+              </div>
+            </div>
+
+            <!-- Dados Leiria -->
+            <ul class="space-y-4 text-white/80 font-light text-sm">
+              <li class="flex items-start space-x-3">
+                <i class="fa-solid fa-location-dot text-brand-blue mt-1"></i>
+                <span>
+                  Zona Industrial Casal do Cego, Fracção F Pavilhão 6 - Marrazes,<br>
+                  2415-687 Leiria - Portugal
+                </span>
+              </li>
+              <li class="flex items-center space-x-3">
+                <i class="fa-solid fa-compass text-brand-blue"></i>
+                <a href="https://www.google.com/maps/search/?api=1&query=39.764107,-8.79271" target="_blank" class="hover:text-brand-blue transition-colors font-mono">
+                  GPS: 39º 45' 50,785" N | 8º 47' 33,755" W
+                </a>
+              </li>
+              <!-- Telefone fixo em destaque com protocolo tel: -->
+              <li class="flex items-center space-x-3 bg-white/5 p-3 rounded-lg border border-white/5">
+                <i class="fa-solid fa-phone text-brand-blue text-base"></i>
+                <div class="flex-grow">
+                  <span class="text-xs text-white/50 block">Telefone Fixo (Chamada rede fixa nacional)</span>
+                  <a href="tel:+351244821796" class="text-lg font-bold text-white hover:text-brand-blue transition-colors tracking-wide">
+                    +351 244 821 796
+                  </a>
+                </div>
+              </li>
+              <li class="flex items-start space-x-3">
+                <i class="fa-solid fa-envelope text-brand-blue mt-1"></i>
+                <div class="space-y-1">
+                  <a href="mailto:geral@teknospiro.com" class="hover:text-brand-blue transition-colors block">geral@teknospiro.com</a>
+                  <a href="mailto:encomendas@teknospiro.com" class="hover:text-brand-blue transition-colors block">encomendas@teknospiro.com</a>
+                </div>
+              </li>
+            </ul>
+          </div>
+
+          <a href="https://www.google.com/maps/search/?api=1&query=39.764107,-8.79271" target="_blank" class="w-full inline-flex items-center justify-center space-x-2 bg-white/5 hover:bg-white/10 text-white font-semibold py-3 rounded-full border border-white/10 hover:border-white/20 transition-all duration-300">
+            <i class="fa-solid fa-map-location-dot"></i>
+            <span>Como Chegar à Sede (Google Maps)</span>
+          </a>
+        </div>
+
+        <!-- Filial Algarve -->
+        <div class="bg-brand-dark/40 border border-white/5 p-8 rounded-2xl space-y-6 flex flex-col justify-between">
+          <div class="space-y-6">
+            <div class="flex items-center space-x-4">
+              <div class="w-12 h-12 bg-brand-blue/10 border border-brand-blue/20 rounded-full flex items-center justify-center text-brand-blue text-xl">
+                <i class="fa-solid fa-warehouse"></i>
+              </div>
+              <div>
+                <span class="text-xs text-brand-blue font-semibold tracking-wider uppercase">Distribuição & Apoio</span>
+                <h3 class="font-display font-bold text-2xl text-white">Loulé (Algarve)</h3>
+              </div>
+            </div>
+
+            <!-- Dados Algarve -->
+            <ul class="space-y-4 text-white/80 font-light text-sm">
+              <li class="flex items-start space-x-3">
+                <i class="fa-solid fa-location-dot text-brand-blue mt-1"></i>
+                <span>
+                  Zona Industrial de Loulé Nascente, Lote 2E, Campina de Baixo,<br>
+                  8100-271 Loulé - Portugal
+                </span>
+              </li>
+              <li class="flex items-center space-x-3">
+                <i class="fa-solid fa-compass text-brand-blue"></i>
+                <a href="https://www.google.com/maps/search/?api=1&query=37.127139,-8.041278" target="_blank" class="hover:text-brand-blue transition-colors font-mono">
+                  GPS: 37º 7' 37,7" N | 8º 2' 28,6" W
+                </a>
+              </li>
+              <li class="grid grid-cols-1 sm:grid-cols-2 gap-4">
+                <!-- Fixo Algarve com tel: -->
+                <div class="bg-white/5 p-3 rounded-lg border border-white/5">
+                  <i class="fa-solid fa-phone text-brand-blue text-sm mb-1 block"></i>
+                  <span class="text-[10px] text-white/50 block">Rede Fixa Nacional</span>
+                  <a href="tel:+351289392041" class="text-base font-bold text-white hover:text-brand-blue transition-colors tracking-wide">
+                    +351 289 392 041
+                  </a>
+                </div>
+                <!-- Telemóvel Algarve com tel: -->
+                <div class="bg-white/5 p-3 rounded-lg border border-white/5">
+                  <i class="fa-solid fa-mobile-screen-button text-brand-blue text-sm mb-1 block"></i>
+                  <span class="text-[10px] text-white/50 block">Rede Móvel Nacional</span>
+                  <a href="tel:+351926995388" class="text-base font-bold text-white hover:text-brand-blue transition-colors tracking-wide">
+                    +351 926 995 388
+                  </a>
+                </div>
+              </li>
+              <li class="flex items-start space-x-3">
+                <i class="fa-solid fa-envelope text-brand-blue mt-1"></i>
+                <a href="mailto:algarve@teknospiro.com" class="hover:text-brand-blue transition-colors block">algarve@teknospiro.com</a>
+              </li>
+            </ul>
+          </div>
+
+          <a href="https://www.google.com/maps/search/?api=1&query=37.127139,-8.041278" target="_blank" class="w-full inline-flex items-center justify-center space-x-2 bg-white/5 hover:bg-white/10 text-white font-semibold py-3 rounded-full border border-white/10 hover:border-white/20 transition-all duration-300">
+            <i class="fa-solid fa-map-location-dot"></i>
+            <span>Como Chegar à Filial (Google Maps)</span>
+          </a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <!-- Rodapé (Footer) -->
+  <footer class="bg-brand-dark py-12 border-t border-white/5">
+    <div class="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
+      <div class="flex flex-col md:flex-row items-center justify-between gap-8">
+        
+        <!-- Logo e Copyright -->
+        <div class="flex flex-col items-center md:items-start space-y-3">
+          <img src="https://static.wixstatic.com/media/54ee6b_07bfb6d3b789485798ecec1bc8130609~mv2.png/v1/fill/w_116,h_38,al_c,q_85,usm_0.66_1.00_0.01,enc_avif,quality_auto/logo%20tek%20Branco.png" 
+               alt="Teknospiro Logo" class="h-8 w-auto object-contain">
+          <p class="text-xs text-white/50 font-light">
+            &copy; 2026 Teknospiro, Lda. Todos os direitos reservados.
+          </p>
+        </div>
+
+        <!-- Links Sociais e de Navegação Rápida -->
+        <div class="flex flex-col items-center md:items-end space-y-4">
+          <div class="flex space-x-6 text-sm">
+            <a href="#home" class="text-white/60 hover:text-white transition-colors">Voltar ao Topo</a>
+            <a href="#empresa" class="text-white/60 hover:text-white transition-colors">Empresa</a>
+            <a href="#servicos" class="text-white/60 hover:text-white transition-colors">Serviços</a>
+            <a href="#contactos" class="text-white/60 hover:text-white transition-colors">Contactos</a>
+          </div>
+          <!-- Facebook Link Original -->
+          <div class="flex space-x-4">
+            <a href="https://www.facebook.com/Teknospiro/" target="_blank" class="w-8 h-8 rounded-full bg-white/5 border border-white/10 hover:border-brand-blue hover:bg-brand-blue hover:text-white flex items-center justify-center text-white/70 transition-all duration-300" aria-label="Siga-nos no Facebook">
+              <i class="fa-brands fa-facebook-f"></i>
+            </a>
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </footer>
+
+  <!-- Botão Flutuante de WhatsApp (Telemóvel do Algarve) -->
+  <a href="https://wa.me/351926995388" target="_blank" 
+     class="fixed bottom-6 right-6 w-14 h-14 rounded-full bg-green-500 hover:bg-green-600 text-white shadow-xl hover:scale-110 active:scale-95 transition-all duration-300 flex items-center justify-center z-50 animate-bounce"
+     aria-label="Contacte-nos pelo WhatsApp">
+    <i class="fa-brands fa-whatsapp text-3xl"></i>
+  </a>
+
+  <!-- Script JS -->
+  <script src="script.js"></script>
+</body>
+</html>

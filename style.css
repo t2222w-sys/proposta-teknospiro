@@ -1,0 +1,105 @@
+/* Custom Styles for Teknospiro - Industrial AVAC & Duct Manufacturing */
+
+/* Blueprint Grid Background Pattern (Signature Element) */
+.blueprint-grid {
+  background-size: 40px 40px;
+  background-image: 
+    linear-gradient(to right, rgba(255, 255, 255, 0.03) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(255, 255, 255, 0.03) 1px, transparent 1px);
+  background-position: center center;
+}
+
+/* Specific Section Grid Variation (Thinner & Darker Grid) */
+.blueprint-grid-dark {
+  background-size: 20px 20px;
+  background-image: 
+    linear-gradient(to right, rgba(22, 106, 234, 0.015) 1px, transparent 1px),
+    linear-gradient(to bottom, rgba(22, 106, 234, 0.015) 1px, transparent 1px);
+}
+
+/* Custom Scrollbar for Premium Feel */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #1F242E;
+}
+::-webkit-scrollbar-thumb {
+  background: #2D3748;
+  border-radius: 9999px;
+  border: 2px solid #1F242E;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #166AEA;
+}
+
+/* Glassmorphism Details */
+.glass-panel {
+  background: rgba(31, 36, 46, 0.7);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.05);
+}
+
+/* Navigation Links Styling and Active State Indicators */
+.nav-link {
+  position: relative;
+  padding-bottom: 4px;
+}
+.nav-link::after {
+  content: '';
+  position: absolute;
+  bottom: 0;
+  left: 50%;
+  width: 0;
+  height: 2px;
+  background-color: #166AEA;
+  transition: all 0.3s ease;
+  transform: translateX(-50%);
+}
+.nav-link:hover::after,
+.nav-link.active::after {
+  width: 100%;
+}
+
+/* Card Metallic Sheen Effect (Hover Glow) */
+.group:hover .group-hover\:scale-105 {
+  transform: scale(1.05);
+}
+
+/* Scroll Animation Transitions */
+[data-animate] {
+  opacity: 0;
+  transform: translateY(20px);
+  transition: opacity 0.8s cubic-bezier(0.16, 1, 0.3, 1), transform 0.8s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+[data-animate].animated {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Delay modifiers for sequenced entrance */
+[data-animate].delay-100 { transition-delay: 100ms; }
+[data-animate].delay-200 { transition-delay: 200ms; }
+[data-animate].delay-300 { transition-delay: 300ms; }
+[data-animate].delay-400 { transition-delay: 400ms; }
+
+/* Pulse animation adjustments for active state indicators */
+@keyframes ping-slow {
+  0% { transform: scale(1); opacity: 0.8; }
+  70%, 100% { transform: scale(2.2); opacity: 0; }
+}
+.animate-ping-slow {
+  animation: ping-slow 2s cubic-bezier(0.16, 1, 0.3, 1) infinite;
+}
+
+/* Gallery Hover Transition Adjustments */
+.gallery-card img {
+  will-change: transform;
+  transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
+}
+
+.gallery-card:hover img {
+  transform: scale(1.06);
+}
